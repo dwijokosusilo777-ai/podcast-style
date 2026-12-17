@@ -19,6 +19,6 @@ Voice-first motion typography reference for Shortform Clips.
 ## Examples
 
 - Flagship 24s: https://youtube.com/shorts/XI62ni3Wz8E
-- Long podcast 7:36: five Cinetic segments (hook, story, pattern interrupt, captions, audio+CTA), seven Mako voice blocks.
+- Long podcast 7:36: https://youtu.be/qSOhpCmu1kI — five Cinetic segments (hook, story, pattern interrupt, captions, audio+CTA), seven Mako voice blocks.
 
 Concept samples with AI-assisted visuals and AI-generated voiceover. B-roll: Freestocks, Everyday Life, Played N Faved, Cold Atmospheric Footage (CC BY); guest footage Mixkit free license. Cinetic: Leonxlnx/cinetic (MIT). RobustVideoMatting: PeterL1n (GPL-3.0).
