@@ -22,3 +22,7 @@ Voice-first motion typography reference for Shortform Clips.
 - Long podcast 7:36: https://youtu.be/qSOhpCmu1kI — five Cinetic segments (hook, story, pattern interrupt, captions, audio+CTA), seven Mako voice blocks.
 
 Concept samples with AI-assisted visuals and AI-generated voiceover. B-roll: Freestocks, Everyday Life, Played N Faved, Cold Atmospheric Footage (CC BY); guest footage Mixkit free license. Cinetic: Leonxlnx/cinetic (MIT). RobustVideoMatting: PeterL1n (GPL-3.0).
+
+## Peta style @nanbe.tips
+
+Sembilan style dibongkar cara generate-nya di situs: template slideshow, model Hanif, proof harian, carousel, webtoon long-form, Dahlia painterly, paper-art/duel (ditolak boneka), explainer insert, talking head + typography. Sebagian konten diproduksi Gemini; situs menandai mana terbukti dari file/prompt kita, mana disimpulkan dari hasil akhir.
